@@ -142,7 +142,8 @@ Source of truth: [`standards_matrix.json`](standards_matrix.json)
 
 ## 4. Official Primary References
 
-- **CMS-0057-F Fact Sheet:** [https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f](https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f)
+- **CMS-0057-F Policy & Regulations Overview:** [https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/policies-regulations/cms-interoperability-prior-authorization-final-rule-cms-0057-f](https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/policies-regulations/cms-interoperability-prior-authorization-final-rule-cms-0057-f)
+- **CMS-0057-F Official Fact Sheet:** [https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f](https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f)
 - **HL7 FHIR R4:** [https://hl7.org/fhir/R4/](https://hl7.org/fhir/R4/)
 - **HL7 US Core IG:** [https://hl7.org/fhir/us/core/](https://hl7.org/fhir/us/core/)
 - **HL7 Da Vinci Implementation Guides (CRD, DTR, PAS, PDex):** [https://confluence.hl7.org/display/DVP](https://confluence.hl7.org/display/DVP)

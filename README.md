@@ -4,6 +4,12 @@ A 6-part **visual-first, case-study series** breaking down recent **CMS and ONC 
 
 > **Core Thesis:** Healthcare AI rarely fails because models are weak—it fails because clinical, claims, and pricing data sit in incompatible silos. Federal interoperability mandates are quietly building the exact structured rails that safe, auditable healthcare AI requires.
 
+## Why This Playbook Matters
+
+**CMS-0057-F** (the CMS Interoperability and Prior Authorization Final Rule) is reshaping clinical and payer IT operations from the ground up. Preparing for the **January 1, 2027** API deadline isn't just about exposing endpoints to check a compliance box—it moves healthcare away from manual faxes, payer portals, and fragmented records toward **standardized, governed FHIR exchange**.
+
+That forces organizations to standardize clinical data, verify identities, govern access, and embed real-time data exchange directly into clinical workflows. It is also the exact operational foundation needed for safe, auditable healthcare AI—aligning directly with CMS's broader **Clinical Super Intelligence Roadmap**.
+
 ## How Every Part Is Structured (4-Pillar Format)
 
 Every part in this series follows the same lightweight, practical blueprint—no bloated frontend frameworks, just clear visuals, plain-English policy walkthroughs, primary sources, and runnable code:
