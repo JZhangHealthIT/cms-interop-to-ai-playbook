@@ -1,0 +1,111 @@
+{
+  "title": "CMS-0057-F Interoperability Standards & IGs Matrix",
+  "apis": [
+    {
+      "id": "patient_access",
+      "name": "Patient Access API",
+      "deadline": "Jan 1, 2027 (PA expansion) / Jan 1, 2026 (Metrics)",
+      "consent_model": "Patient-Initiated (OAuth 2.0 + OIDC)",
+      "key_exclusions": "Excludes drug prior authorizations",
+      "ai_unlock": "Gives patient-facing AI agents verified claims, clinical, and PA status data."
+    },
+    {
+      "id": "provider_access",
+      "name": "Provider Access API",
+      "deadline": "Jan 1, 2027",
+      "consent_model": "Opt-Out (Attribution Required)",
+      "key_exclusions": "Excludes provider remittances, cost-sharing, and drug PAs",
+      "ai_unlock": "Bulk population context for clinical AI without fragile EHR screen-scraping."
+    },
+    {
+      "id": "payer_to_payer",
+      "name": "Payer-to-Payer API",
+      "deadline": "Jan 1, 2027",
+      "consent_model": "Opt-In (Offer within 1 week; 1-day SLA)",
+      "key_exclusions": "Excludes remittances, cost-sharing, drug PAs, and denied PAs",
+      "ai_unlock": "Solves longitudinal fragmentation across 5 years of prior plan history."
+    },
+    {
+      "id": "prior_auth",
+      "name": "Prior Authorization API",
+      "deadline": "Jan 1, 2027",
+      "consent_model": "SMART / Backend Auth",
+      "key_exclusions": "Excludes drug prior authorizations",
+      "ai_unlock": "Maps directly to MCP/A2A tools pairing CQL rules with LLM note extraction."
+    }
+  ],
+  "standards": [
+    {
+      "name": "USCDI (45 CFR 170.213)",
+      "category": "Required",
+      "apis": { "patient_access": "required", "provider_access": "required", "payer_to_payer": "required", "prior_auth": "na" },
+      "note": "Baseline clinical data classes for US interoperability."
+    },
+    {
+      "name": "FHIR Release 4.0.1",
+      "category": "Required",
+      "apis": { "patient_access": "required", "provider_access": "required", "payer_to_payer": "required", "prior_auth": "required" },
+      "note": "Core RESTful resource format across all CMS-0057-F APIs."
+    },
+    {
+      "name": "HL7 FHIR US Core IG STU 3.1.1",
+      "category": "Required",
+      "apis": { "patient_access": "required", "provider_access": "required", "payer_to_payer": "required", "prior_auth": "required" },
+      "note": "US-specific constraints on FHIR resources (Patient, Condition, Observation, etc.)."
+    },
+    {
+      "name": "HL7 SMART App Launch IG 1.0.0",
+      "category": "Required",
+      "apis": { "patient_access": "required", "provider_access": "required", "payer_to_payer": "none", "prior_auth": "required" },
+      "note": "OAuth 2.0 authorization framework for apps and EHR launches."
+    },
+    {
+      "name": "HL7 FHIR Bulk Data Access IG v1.0.0",
+      "category": "Required",
+      "apis": { "patient_access": "none", "provider_access": "required", "payer_to_payer": "required", "prior_auth": "none" },
+      "note": "Asynchronous $export for population-level NDJSON transfers."
+    },
+    {
+      "name": "OpenID Connect Core 1.0",
+      "category": "Required",
+      "apis": { "patient_access": "required", "provider_access": "none", "payer_to_payer": "none", "prior_auth": "none" },
+      "note": "Identity layer for patient-facing authentication."
+    },
+    {
+      "name": "CARIN for Blue Button IG STU 2.0.0",
+      "category": "Recommended",
+      "apis": { "patient_access": "recommended", "provider_access": "recommended", "payer_to_payer": "recommended", "prior_auth": "none" },
+      "note": "Maps claims/EOB data into standardized FHIR ExplanationOfBenefit."
+    },
+    {
+      "name": "SMART App Launch IG 2.0.0 (Backend Services)",
+      "category": "Recommended",
+      "apis": { "patient_access": "none", "provider_access": "recommended", "payer_to_payer": "recommended", "prior_auth": "none" },
+      "note": "JWT-based system-to-system authentication without human login."
+    },
+    {
+      "name": "Da Vinci PDex IG STU 2.0.0",
+      "category": "Recommended",
+      "apis": { "patient_access": "recommended", "provider_access": "recommended", "payer_to_payer": "recommended", "prior_auth": "none" },
+      "note": "Standardizes payer clinical/claims exchange and member matching."
+    },
+    {
+      "name": "Da Vinci CRD IG STU 2.0.1",
+      "category": "Recommended",
+      "apis": { "patient_access": "none", "provider_access": "none", "payer_to_payer": "none", "prior_auth": "recommended" },
+      "note": "CDS Hooks workflow: checks if prior auth is required at point of order."
+    },
+    {
+      "name": "Da Vinci DTR IG STU 2.0.0",
+      "category": "Recommended",
+      "apis": { "patient_access": "none", "provider_access": "none", "payer_to_payer": "none", "prior_auth": "recommended" },
+      "note": "FHIR Questionnaires + CQL rules to pull required documentation."
+    },
+    {
+      "name": "Da Vinci PAS IG STU 2.0.1",
+      "category": "Recommended",
+      "apis": { "patient_access": "none", "provider_access": "none", "payer_to_payer": "none", "prior_auth": "recommended" },
+      "note": "Packages and submits prior auth requests/responses as FHIR Bundles."
+    }
+  ]
+}
