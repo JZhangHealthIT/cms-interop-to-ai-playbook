@@ -1,0 +1,16 @@
+# Secrets & Environment
+.env
+.venv/
+__pycache__/
+
+# Local Databases & Scratch
+*.duckdb
+*.duckdb.wal
+*.sqlite
+
+# Web / Node
+web/node_modules/
+web/dist/
+
+# OS / Editor
+.DS_Store

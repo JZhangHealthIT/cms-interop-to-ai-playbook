@@ -1,0 +1,18 @@
+services:
+  hapi-fhir:
+    image: hapiproject/hapi:latest
+    container_name: cms-playbook-fhir
+    ports:
+      - "8080:8080"
+    environment:
+      HAPI_FHIR_FHIR_VERSION: R4
+      HAPI_FHIR_ALLOW_EXTERNAL_REFERENCES: "true"
+      HAPI_FHIR_EXPUNGE_ENABLED: "true"
+      HAPI_FHIR_CORS_ALLOWED_ORIGIN: "*"
+      JAVA_TOOL_OPTIONS: "-Xms512m -Xmx2g"
+    volumes:
+      - hapi_fhir_data:/app/target/database
+    restart: unless-stopped
+
+volumes:
+  hapi_fhir_data:
