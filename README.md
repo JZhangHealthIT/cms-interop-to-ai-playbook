@@ -1,6 +1,6 @@
 # CMS Interoperability to Healthcare AI Playbook
 
-A 6-part **visual-first, case-study series** breaking down recent **CMS and ONC healthcare IT rules** (CMS-0057-F, CMS-1848-F, Price Transparency, and HTI-5)—paired with **free, open-source, hands-on labs** built on Docker HAPI FHIR R4, Synthea, DuckDB, and Python.
+A 4-part **visual-first, case-study series** breaking down recent **CMS and ONC healthcare IT rules** (CMS-0057-F, CMS-1848-F, Price Transparency, and HTI-5)—paired with **free, open-source, hands-on labs** built on Docker HAPI FHIR R4, Synthea, DuckDB, and Python.
 
 > **Core Thesis:** Healthcare AI rarely fails because models are weak—it fails because clinical, claims, and pricing data sit in incompatible silos. Federal interoperability mandates are quietly building the exact structured rails that safe, auditable healthcare AI requires.
 
@@ -19,16 +19,14 @@ Every part in this series follows the same lightweight, practical blueprint—no
 3. **Official References:** Direct citations and links to **CMS fact sheets**, **Federal Register final rules**, and **HL7 / Da Vinci Implementation Guides**.
 4. **Hands-On Code:** Runnable Python scripts and notebooks inside each lab folder—**zero PHI**, **100% synthetic or publicly published federal data**.
 
-## 6-Part Series & Hands-On Labs
+## 4-Part Series & Hands-On Labs
 
 | Part | Topic & Rule | Status | Lab | Article |
 | :--- | :--- | :--- | :--- | :--- |
-| **1** | **The 2027 Healthcare IT Regulatory Map** *(CMS-0057-F, CMS-1848-F, HTI-5)* | In Progress | [Lab 01: Standards Matrix](labs/01_standards_matrix/README.md) | [Part 1 LinkedIn Post](articles/part1_linkedin_post.md) |
-| **2** | **Patient & Provider Access APIs** *(Bulk FHIR, Attribution & Opt-Out)* | Planned | `labs/02_bulk_fhir_duckdb/` | Planned |
-| **3** | **Payer-to-Payer API** *(5-Year Longitudinal Merge in 24 Hours)* | Planned | `labs/03_payer_to_payer/` | Planned |
-| **4** | **Prior Authorization API Simulator** *(Live 9-Step CRD / DTR / PAS)* | Planned | `labs/04_prior_auth_crd_pas/` | Planned |
-| **5** | **ACO Digital Quality Measures (dQMs)** *(CMS-1848-F & Care-Gap Extraction)* | Planned | `labs/05_aco_dqm_care_gaps/` | Planned |
-| **6** | **Price Transparency & Post-HTI-5 AI** *(MRF JSON + FHIR via MCP)* | Planned | `labs/06_mrf_pricing_mcp/` | Planned |
+| **1** | **The 2027 Healthcare IT Regulatory Map** *(CMS-0057-F, CMS-1848-F, HTI-5)* | Published | [Lab 01: Standards Matrix](labs/01_standards_matrix/README.md) | [Part 1 LinkedIn Post (Published)](articles/part1_linkedin_post.md) |
+| **2** | **The Data Exchange Rails: Patient, Provider & Payer-to-Payer APIs** *(Bulk FHIR, Attribution, Opt-Out vs. Opt-In & 5-Year Longitudinal Merge)* | In Progress | `labs/02_fhir_access_p2p/` | Part 2 LinkedIn Article (Planned) |
+| **3** | **Automating Prior Authorization** *(Live 9-Step CRD / DTR / PAS Simulator)* | Planned | `labs/03_prior_auth_crd_pas/` | Part 3 LinkedIn Article (Planned) |
+| **4** | **Beyond Compliance: dQMs, Price Transparency & Clinical AI** *(CMS-1848-F Care-Gap Extraction, MRF JSON + Post-HTI-5 FHIR via MCP)* | Planned | `labs/04_dqm_pricing_ai_mcp/` | Part 4 LinkedIn Article (Planned) |
 
 ## Repository Structure
 

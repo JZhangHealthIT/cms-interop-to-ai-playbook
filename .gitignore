@@ -1,5 +1,6 @@
 # Secrets & Environment
 .env
+*.pem
 .venv/
 __pycache__/
 
