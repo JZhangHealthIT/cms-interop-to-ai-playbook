@@ -24,7 +24,7 @@ Every part in this series follows the same lightweight, practical blueprint—no
 | Part | Topic & Rule | Status | Lab | Article |
 | :--- | :--- | :--- | :--- | :--- |
 | **1** | **The 2027 Healthcare IT Regulatory Map** *(CMS-0057-F, CMS-1848-F, HTI-5)* | Published | [Lab 01: Standards Matrix](labs/01_standards_matrix/README.md) | [Part 1 LinkedIn Post (Published)](articles/part1_linkedin_post.md) |
-| **2** | **The Data Exchange Rails: Patient, Provider & Payer-to-Payer APIs** *(Bulk FHIR, Attribution, Opt-Out vs. Opt-In & 5-Year Longitudinal Merge)* | In Progress | `labs/02_fhir_access_p2p/` | Part 2 LinkedIn Article (Planned) |
+| **2** | **The Data Exchange Rails: Patient, Provider & Payer-to-Payer APIs** *(Bulk FHIR, Attribution, Opt-Out vs. Opt-In & 5-Year Longitudinal Merge)* | In Progress | [Lab 02: Colab Notebook](labs/02_fhir_access_p2p/) | Part 2 LinkedIn Article (Planned) |
 | **3** | **Automating Prior Authorization** *(Live 9-Step CRD / DTR / PAS Simulator)* | Planned | `labs/03_prior_auth_crd_pas/` | Part 3 LinkedIn Article (Planned) |
 | **4** | **Beyond Compliance: dQMs, Price Transparency & Clinical AI** *(CMS-1848-F Care-Gap Extraction, MRF JSON + Post-HTI-5 FHIR via MCP)* | Planned | `labs/04_dqm_pricing_ai_mcp/` | Part 4 LinkedIn Article (Planned) |
 
@@ -34,7 +34,8 @@ Every part in this series follows the same lightweight, practical blueprint—no
 cms-interop-to-ai-playbook/
 ├── articles/                  # Visual-first case-study writeups & LinkedIn posts
 ├── labs/
-│   └── 01_standards_matrix/   # Part 1 data, diagrams, and runnable code
+│   ├── 01_standards_matrix/   # Part 1 standards matrix, diagrams, and LinkedIn visual
+│   └── 02_fhir_access_p2p/    # Part 2 Colab-first notebook & zero-PHI synthetic FHIR R4 data
 ├── data/
 │   ├── policies/              # Public CMS/LCD policy artifacts (zero PHI)
 │   └── synthea_r4/            # Synthetic FHIR R4 patient bundles
