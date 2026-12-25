@@ -116,6 +116,8 @@ In **Part 3 — Automating Prior Authorization (*Live 9-Step CRD / DTR / PAS Sim
 
 Try the Part 2 demo: **[INSERT_PUBLIC_COLAB_LINK]**
 
-*Disclaimer: Personal project using public CMS/HL7 docs, open test servers, and synthetic data. Views are my own and do not represent my employer.*
-
 #CMS0057F #FHIR #HealthcareInteroperability #PriorAuthorization #HealthIT #HealthcareAI #DataEngineering
+
+---
+- **About the author:** Jie Zhang is a Senior Healthcare Data Engineer and Systems Architect at Cincinnati Children’s Hospital Medical Center, with 7+ years of enterprise data experience across health plans, claims/billing pipelines, provider systems, and pharmaceutical clinical computing. Before moving into his current hospital role, he worked in the healthcare insurance industry and holds multiple Epic certifications. Jie specializes in payer-provider data exchange, claims and prior-authorization data modeling, HL7/FHIR interoperability, and building auditable data platforms for AI/ML readiness, with speaking appearances at HIMSS and the Mayo Clinic AI Symposium.
+- *Disclaimer: This series is a personal project based on publicly available CMS/HL7 documentation and synthetic data. Views and examples are my own and do not represent my employer.*
